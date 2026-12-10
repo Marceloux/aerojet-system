@@ -67,3 +67,7 @@ Autenticação por cookie de sessão. Todas as rotas de domínio exigem login. O
 ## Histórico e estado atual
 
 Veja [o registro de recuperação](docs/recovery.md) para distinguir evidências de 2025 e a reconstrução. Os testes automatizados do domínio e serviço foram executados na reconstrução; o build Next.js e a integração MongoDB ainda precisam ser validados com dependências instaladas. A publicação deste código não representa homologação para uso real.
+
+### Interface operacional (redesign)
+
+O painel foi atualizado com identidade Aerojet em azul-grafite, indicadores compactos, navegação com ícones, mapa de aeroportos e rotas planejadas, resumo da frota e pesquisa de voos. Os indicadores e a ocupação são calculados dos registros existentes, sem métricas fictícias. A interface é responsiva e compartilhada entre o modo demo e o front-end Next.js. O mapa usa geometria Natural Earth (domínio público); não representa rastreamento ao vivo.
