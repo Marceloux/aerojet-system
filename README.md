@@ -1,5 +1,9 @@
 # Aerojet System ✈
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-Vercel-087e8b?logo=vercel)](https://aerojet-system.vercel.app) [![CI](https://github.com/Marceloux/aerojet-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Marceloux/aerojet-system/actions/workflows/ci.yml)
+
+**[Acessar demonstração online](https://aerojet-system.vercel.app)** — interface com dados simulados, somente leitura, sem login ou conexão ao banco de dados. Para experimentar operações de escrita, execute o sistema localmente.
+
 **Sistema demonstrativo de gestão de companhia aérea**, reconstruído a partir do projeto pessoal iniciado em abril de 2025. Centraliza planejamento de voos, frota, pilotos, aeroportos, reservas e usuários.
 
 > Projeto de portfólio. Não utilizar para despacho, navegação aérea, pagamentos ou operações reais.
